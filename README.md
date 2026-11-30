@@ -24,4 +24,5 @@ V `queue.json` pridaj k príspevku `"cancelled": true` a ulož (commit). Stačí
 }]}
 ```
 
+Čas `at` je len orientačný: príspevok vyjde náhodne 0–25 min po ňom a ešte o 3–45 s neskôr (nikdy nie v okrúhly čas).
 Príspevok starší ako 24 hodín sa už nezverejní (zabudnutá fronta nezaplaví profil). Stav každého príspevku je vo Firestore `igPosts/{id}`.
