@@ -1,0 +1,44 @@
+{
+  "posts": [
+    {
+      "id": "2026-12-01-meet-tlak",
+      "at": "2026-12-01T18:00:00+01:00",
+      "type": "carousel",
+      "media": [
+        "2026-w49/post1-meet-tlak-01.jpg",
+        "2026-w49/post1-meet-tlak-02.jpg",
+        "2026-w49/post1-meet-tlak-03.jpg",
+        "2026-w49/post1-meet-tlak-04.jpg",
+        "2026-w49/post1-meet-tlak-05.jpg",
+        "2026-w49/post1-meet-tlak-06.jpg",
+        "2026-w49/post1-meet-tlak-07.jpg"
+      ],
+      "caption": "Tlak is a free app for spraywalls and bouldering gyms 🧗\n\n→ Mark holds on a photo of your wall\n→ Generate new problems when you run out of ideas\n→ Log attempts, sends and flashes\n→ Track your stats and plan sessions with friends\n\nNo subscription. Sign in with Google or Apple.\nAndroid, browser, Mac and Windows. iPhone app coming soon, until then it runs in Safari.\n\nTry it: tlakapp.eu (link in bio)\n\nWhat wall do you climb on? Tell us below 👇\n\n#bouldering #spraywall #homewall #boulderinggym #climbingapp"
+    },
+    {
+      "id": "2026-12-03-route-generator",
+      "at": "2026-12-03T18:00:00+01:00",
+      "type": "carousel",
+      "media": [
+        "2026-w49/post2-route-generator-01.jpg",
+        "2026-w49/post2-route-generator-02.jpg",
+        "2026-w49/post2-route-generator-03.jpg",
+        "2026-w49/post2-route-generator-04.jpg",
+        "2026-w49/post2-route-generator-05.jpg"
+      ],
+      "caption": "Ran out of ideas on your spraywall? Let Tlak set the next problem.\n\n1. Make a template once: photo, wall angle, holds (Tlak can find them for you)\n2. Swipe: every swipe builds a new route for your grade and arm span\n3. Tune it: grade range, number of holds, shape, traverses, one dyno\n\nKeep the routes you like, skip the rest. Free, no subscription.\n\nSave this for your next session 🔖\n\n#spraywall #homewall #climbingtraining #bouldering #moonboard"
+    },
+    {
+      "id": "2026-12-05-grade-chart",
+      "at": "2026-12-05T10:00:00+01:00",
+      "type": "carousel",
+      "media": [
+        "2026-w49/post3-grade-chart-01.jpg",
+        "2026-w49/post3-grade-chart-02.jpg",
+        "2026-w49/post3-grade-chart-03.jpg",
+        "2026-w49/post3-grade-chart-04.jpg"
+      ],
+      "caption": "V scale or Font? Here is the whole table, V0 to V17 🔖\n\nSave it for your next trip abroad. Grades are always approximate: every gym and every area grades a bit differently.\n\nIn Tlak you pick Font or V and the app shows the other one for you.\n\nWhich grade are you projecting right now? 👇\n\n#bouldering #climbinggrades #boulderinglife #climbing #fontainebleau"
+    }
+  ]
+}
